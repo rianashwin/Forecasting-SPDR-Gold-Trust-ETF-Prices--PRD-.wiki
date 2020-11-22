@@ -1,0 +1,13 @@
+Welcome to the Forecasting-SPDR-Gold-Trust-ETF-Prices--PRD- wiki!
+
+This wiki is the main source of documentation for developers working with (or contributing to) this project.
+
+## Quick navigation
+
+| Page | Description |
+| :---                    | --- |
+| Setup guide | A step-by-step to run this project |
+| Pipeline explanation | A walkthrough of the start-to-end script logic |
+| EDA | Insights noted during exploratory data analysis |
+| Results | Evaluation of sample results |
+| Technical documentation | Detailed documentation of code|
