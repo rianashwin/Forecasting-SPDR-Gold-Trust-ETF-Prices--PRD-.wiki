@@ -29,4 +29,4 @@ Once done, we can run the following to activate the Flask endpoint running in lo
 
     python .\CODE\DEVELOPMENT\GET_FORECASTS.py
 
-We can test this endpoint by going to "http://127.0.0.1:5000/latest/all" to get all forecasts or "http://127.0.0.1:5000/latest/1" to obtain forecast for t=1 (replace 1 with any number between 1 and 90 to obtain relevant forecast). Refer [here]() for further explanations.
+We can test this endpoint by going to ht<span>tp://<span>127.0.0.1:5000/latest/all to get all forecasts or ht<span>tp://<span>127.0.0.1:5000/latest/1 to obtain forecast for t=1 (replace 1 with any number between 1 and 90 to obtain relevant forecast). Refer [here]() for further explanations.
