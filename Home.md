@@ -6,7 +6,7 @@ This wiki is the main source of documentation for developers working with (or co
 
 | Page | Description |
 | :---                    | --- |
-| Setup guide | A step-by-step to run this project |
+| [Setup guide](https://github.com/rianashwin/Forecasting-SPDR-Gold-Trust-ETF-Prices--PRD-/wiki/Setup-guide) | A step-by-step to run this project |
 | Pipeline explanation | A walkthrough of the start-to-end script logic |
 | EDA | Insights noted during exploratory data analysis |
 | Results | Evaluation of sample results |
